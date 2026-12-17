@@ -65,4 +65,3 @@ venv\Scripts\activate
 pip install ccxt aiohttp numpy pandas matplotlib tabulate vaderSentiment fastapi uvicorn
 python generate_report.py
 python dashboard_app.py
-Use code with caution.
