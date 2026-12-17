@@ -43,6 +43,8 @@ Sortino
 • OOS Losing Regimes Blocked by k-NN Filter: 165
 • 24h Circuit Breaker Triggers: 0
 
+![Walk-Forward Equity Curve](equity_curve.png)
+
 Key Findings & Next Research Iterations
 
 • Execution Cost Drag: While raw In-Sample gross PnL is positive (+$7.50), crossing the spread on every entry and exit (16 bps round-trip taker + slippage drag = -$57.48) turns net expectancy negative (-$28.42). The next iteration shifts entry execution to passive post-only limit orders (2 bps maker fee) and widens target holding horizons.
