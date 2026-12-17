@@ -1,4 +1,24 @@
+# Virtual environments
 venv/
+.venv/
+env/
+
+# Python cache
 __pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime logs & local databases
 *.log
 *.db
+*.sqlite
+*.sqlite3
+
+# Environment variables / API keys
+.env
+.env.*
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
